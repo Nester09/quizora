@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A quick, friendly general knowledge quiz. Test what you know with Quizora.">
+    <meta name="theme-color" content="#f5f4f0">
+    <title>Quizora — A little knowledge goes a long way</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#" aria-label="Quizora home">
+                <span class="brand-mark">Q</span>
+                <span>quizora</span>
+            </a>
+            <span class="header-note">A little knowledge goes a long way.</span>
+        </header>
+
+        <main>
+            <section class="intro" aria-labelledby="page-title">
+                <p class="eyebrow">THE QUICK QUIZ</p>
+                <h1 id="page-title">Curious how much<br>you <em>really</em> know?</h1>
+                <p class="intro-copy">Ten questions. A mix of topics. A few surprises along the way.</p>
+            </section>
+
+            <section class="quiz-card" aria-label="Quiz">
+                <div class="quiz-topline">
+                    <span id="question-count">QUESTION 01 / 10</span>
+                    <span id="score-label">SCORE <strong>0</strong></span>
+                </div>
+
+                <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+
+                <div id="quiz-view">
+                    <div class="question-meta">
+                        <span class="category-dot"></span>
+                        <span id="category-label">GENERAL KNOWLEDGE</span>
+                    </div>
+                    <h2 id="question-text">Loading your first question…</h2>
+                    <div class="answer-list" id="answer-list"></div>
+                    <div class="feedback" id="feedback" aria-live="polite"></div>
+                    <div class="quiz-actions">
+                        <span class="keyboard-hint">Choose an answer to continue</span>
+                        <button class="button button-primary" id="next-button" type="button" disabled>Next question <span aria-hidden="true">→</span></button>
+                    </div>
+                </div>
+
+                <div id="result-view" class="result-view" hidden>
+                    <p class="eyebrow">THAT'S A WRAP</p>
+                    <h2 id="result-title">Nicely done.</h2>
+                    <p class="result-score" id="result-score">0 <span>/ 10</span></p>
+                    <p class="result-copy" id="result-copy"></p>
+                    <div class="result-details">
+                        <div><strong id="correct-count">0</strong><span>Correct</span></div>
+                        <div><strong id="missed-count">0</strong><span>To revisit</span></div>
+                    </div>
+                    <button class="button button-primary restart-button" id="restart-button" type="button">Play again <span aria-hidden="true">↻</span></button>
+                </div>
+            </section>
+
+            <footer class="page-footer">
+                <span>Made for curious minds.</span>
+                <span>QUIZORA <span aria-hidden="true">·</span> 2026</span>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
